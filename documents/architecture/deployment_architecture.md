@@ -176,11 +176,13 @@ Open `http://localhost:5173`
 
 ---
 
-### 6. Cloud Sandbox (Current)
+### 6. Production Hosting (Current)
 
-The application is currently deployed on MiniMax Cloud Sandbox.
+The application is published from the `master` branch to GitHub Pages through the
+automated build workflow, and Vercel hosts the primary public demo instance.
 
-**URL:** https://wa3bm8pvzpzk.space.minimax.io
+**Primary URL:** https://kenya-health-platform.vercel.app
+**GitHub Pages:** https://oumacavin.github.io/kenya-health-platform/
 
 ---
 
